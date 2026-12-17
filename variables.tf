@@ -3,7 +3,7 @@ variable "instance_type" {
     default = "t3.micro"
 }
 variable "sg_ids" {
-    type = list
+    type = list(any)
 }
 
 variable "project" {
